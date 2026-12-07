@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="fr" data-theme="light">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#fbf9f6" />
+    <meta name="description" content="Malika Zerrouk — développeuse Full Stack. Je conçois des solutions numériques fiables, élégantes et pensées pour durer. Découvrez mes projets, mes compétences et mon parcours." />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Malika Zerrouk — Full Stack Developer" />
+    <meta property="og:description" content="Du concept au produit. Je crée des expériences numériques qui durent." />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Instrument+Serif:ital@0;1&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <title>Malika Zerrouk — Développeuse Full Stack</title>
+    <script>
+      (function(){
+        try {
+          var t=localStorage.getItem('mz-theme');
+          var l=localStorage.getItem('mz-lang');
+          document.documentElement.dataset.theme=t==='dark'?'dark':'light';
+          document.documentElement.lang=l==='en'?'en':'fr';
+          document.querySelector('meta[name="theme-color"]').content=t==='dark'?'#151219':'#fbf9f6';
+        } catch(e) {}
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <form name="contact-malika" netlify netlify-honeypot="bot-field" hidden>
+      <input type="hidden" name="form-name" value="contact-malika" />
+      <input name="bot-field" />
+      <input name="name" />
+      <input name="email" type="email" />
+      <textarea name="message"></textarea>
+    </form>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
